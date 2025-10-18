@@ -1,0 +1,26 @@
+{
+  "name": "practice-redgreenrefactor-hursha-m",
+  "version": "1.0.0",
+  "main": "vowels.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hursha1990/practice-redGreenRefactor-hursha-m.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hursha1990/practice-redGreenRefactor-hursha-m/issues"
+  },
+  "homepage": "https://github.com/hursha1990/practice-redGreenRefactor-hursha-m#readme",
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
